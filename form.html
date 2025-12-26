@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet-Adoption-Center</title>
+    <link href="style.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
+    </style>
+</head>
+<body>
+    
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adopt Form - Barksalot</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;650;700&display=swap" rel="stylesheet">
+</head>
+
+  <body class="form-page-bg">
+
+    <header class="bg-overlay-header">
+        <div class="container">
+            <h1 class="faded-bg-text">Meet Our Friends</h1>
+        </div>
+    </header>
+
+    <main class="form-wrapper">
+        <div class="adoption-card">
+            
+            <a href="index.html" class="exit-icon">
+                <i class="fa-solid fa-xmark"></i>
+            </a>
+
+            <section class="visual-box">
+                <img src="first-dog.png" alt="pet">
+                <div class="photo-info">
+                    <p>Thank you for your interest in</p>
+                    <h2>Barksalot.</h2>
+                </div>
+            </section>
+
+            <section class="fields-box">
+                <form action="save_request.php" method="POST">
+                    
+                    <div class="form-group">
+                        <input type="text" name="user_fullname" placeholder="Name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="email" name="user_mail" placeholder="Email Address" required>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="text" name="quiz_ans" placeholder="What is the word for a baby dog?" required>
+                    </div>
+
+                    <div class="form-group">
+                        <textarea name="user_comment" placeholder="Comment (optional)" rows="4"></textarea>
+                    </div>
+
+                    <div class="submit-area">
+                        <button type="submit" class="btn-send">Submit</button>
+                    </div>
+                    
+                </form>
+            </section>
+
+        </div>
+    </main>
+                
+
+
+ <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/js/all.min.js"
+        integrity="sha512-6BTOlkauINO65nLhXhthZMtepgJSghyimIalb+crKRPhvhmsCdnIuGcVbR5/aQY2A+260iC1OPy1oCdB6pSSwQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</body>
+</html>
